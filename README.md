@@ -1,2 +1,1 @@
-# curso-henry
-repositorio de prueba del curso de henry
+este proyechto es una prueba de como crear un repositorio y clonarlo desde github a mi computadora
